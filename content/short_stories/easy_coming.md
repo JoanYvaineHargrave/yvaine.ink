@@ -1,5 +1,5 @@
 +++
-title = 'Where It Comes From'
+title = 'Easy Coming'
 +++
 ---
 There is something rather uncomfortable about being loved unconditionally. That regardless of what I do — what I amount to and what I do not — I am still cared for. It is for this reason, I think, that my relationship with family is the way it is. With friends, there’s a feeling that I chose them and they chose me. That we are friends because we meet certain needs for one another, and that if a day comes when they are consistently unmet, the friendship shall cease.
