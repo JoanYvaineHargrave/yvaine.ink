@@ -1,0 +1,5 @@
++++
+title = 'Morning Breath'
++++
+---
+Every now and again I catch a whiff of something, and it reminds me of you. Of the times we woke up next to each other, without a care for our morning breath. Of the time we walked for an hour thirty because someone didn’t wanna ride the bus. Of the time I fell in the snow, and instead of laughing along as I laughed at myself, you sat next to me. We watched the stars, and you pointed out a few constellations—I’ve never understood how people have an eye for those. It’s been a while. The seasons have changed. The smell’s still here. It’s as though I’ve spent so much time with you that your scent has come to rest in my nose, and every now and again, I am lucky enough to notice it. Sometimes it leaves me feeling empty, or longing. Most of the time, I just smile.
